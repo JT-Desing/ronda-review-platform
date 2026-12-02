@@ -1,4 +1,4 @@
-FROM postgres:17-alpine
+FROM postgres:19-alpine
 # gosu is the postgres entrypoint helper; this image has its own entrypoint.
 # Changes daily in CI so a cached layer cannot keep fixed Alpine CVEs.
 ARG APK_REFRESH
